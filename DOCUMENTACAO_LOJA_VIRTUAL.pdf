@@ -1,0 +1,55 @@
+# Raiado Conceito
+
+Loja virtual responsiva desenvolvida com PHP, MySQL, HTML, CSS e JavaScript. O projeto inclui catálogo com filtros, página de produto, carrinho, checkout, autenticação e painel administrativo.
+
+## Funcionalidades
+
+- Página inicial moderna e responsiva
+- Busca, categorias e filtros de preço
+- Produtos em destaque e ofertas
+- Carrinho de compras com cálculo de frete
+- Cadastro, login e finalização de pedido
+- Painel administrativo de produtos e pedidos
+- Cadastro e edição de produtos com envio de imagem
+- Gestão de funcionários, gerentes e administradores
+- Controle de acesso por nível de usuário
+- Layout adaptado para celular, tablet e computador
+
+## Como executar
+
+1. Crie um banco MySQL e importe `loja/banco_de_dados.sql`.
+2. Copie `.env.example` para `.env` e configure as credenciais.
+3. Inicie o servidor na pasta `loja`:
+
+```bash
+php -S localhost:8000
+```
+
+4. Acesse `http://localhost:8000`.
+
+## Atualização de um banco existente
+
+Se você já importou o banco antes da criação dos perfis de funcionários, importe também:
+
+```text
+loja/migracao_admin.sql
+```
+
+Depois, saia do painel e faça login novamente para carregar o nível de acesso.
+
+## Acessos administrativos
+
+- **Administrador:** acesso completo.
+- **Gerente:** produtos, pedidos e cadastro da equipe.
+- **Funcionário:** produtos e pedidos.
+
+Painel: `http://localhost:8000/admin/`
+
+Usuário inicial:
+
+```text
+E-mail: admin@loja.com
+Senha: password
+```
+
+Troque essa senha antes de colocar o projeto em produção.
